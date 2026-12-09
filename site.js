@@ -9,7 +9,7 @@ const GAMES = [
     tag: "Sports",
     img: "img/cricket-smash-heroes.jpg",
     desc: "Step up to the crease and smash sixes! Time your shots, beat the bowlers and chase big targets in quick, action-packed matches.",
-    links: { "Google Play": "", "GameDistribution": "", "Playgama": "" }
+    links: { "Google Play": "https://play.google.com/store/apps/details?id=com.pixelsnapstudios.cricketsmashheroes" }
   },
   {
     name: "Puppy Ranch: Pet Breeder",
@@ -17,7 +17,7 @@ const GAMES = [
     tag: "Casual",
     img: "img/puppy-ranch.jpg",
     desc: "Raise, care for and breed adorable puppies. Grow your ranch, discover new breeds and build the happiest dog farm around.",
-    links: { "GameDistribution": "", "Playgama": "" }
+    links: { "Playgama": "https://playgama.com/game/puppy-ranch--pet-breeder" }
   },
   {
     name: "Desert Gunship",
@@ -25,7 +25,7 @@ const GAMES = [
     tag: "Action",
     img: "img/desert-gunship.jpg",
     desc: "Take the controls of an attack helicopter and strike enemy bases across the desert. Upgrade your gunship and survive every mission.",
-    links: { "GameDistribution": "", "Playgama": "" }
+    links: { "Playgama": "https://playgama.com/game/desert-gunship" }
   },
   {
     name: "Ace Squadron: Sky Shooter",
@@ -34,7 +34,7 @@ const GAMES = [
     img: "img/ace-squadron.jpg",
     pos: "right center",
     desc: "Fly into battle as an ace pilot. Dodge bullets, blast enemy fighters and power up your jet in this fast arcade sky shooter.",
-    links: { "GameDistribution": "", "Playgama": "" }
+    links: { "Google Play": "https://play.google.com/store/apps/details?id=com.acesquadron.skyshooter", "Playgama": "https://playgama.com/game/ace-sqaudron--sky-shooter" }
   },
   {
     name: "Bubble Smash",
@@ -42,7 +42,7 @@ const GAMES = [
     tag: "Puzzle",
     img: "img/bubble-smash.jpg",
     desc: "Merge, match and pop your way through colorful levels. Unlock power-ups and smash every bubble on the board.",
-    links: { "GameDistribution": "", "Playgama": "" }
+    links: { "Playgama": "https://playgama.com/game/bubble-smash" }
   }
 ];
 // ===================================================
