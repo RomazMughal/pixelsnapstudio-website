@@ -70,7 +70,10 @@ section{padding:90px 0}
 .game:hover .thumb img{transform:scale(1.06)}
 .game .tag{position:absolute;top:12px;left:12px;background:#fff;padding:5px 12px;border-radius:999px;font-size:.76rem;font-weight:800;color:var(--navy);box-shadow:0 4px 12px rgba(0,0,0,.15)}
 .game .body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
-.game h3{font-size:1.25rem}
+.game h3{font-size:1.2rem}
+.title-row{display:flex;align-items:center;gap:14px;margin-top:-50px}
+.title-row h3{padding-top:34px}
+.gicon{width:72px;height:72px;border-radius:18px;border:4px solid #fff;box-shadow:0 8px 20px rgba(6,46,98,.25);flex:none;position:relative;z-index:2;object-fit:cover}
 .game p{color:var(--muted);font-size:.96rem;flex:1}
 .platforms{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .platforms a,.platforms span{font-size:.8rem;font-weight:800;padding:6px 12px;border-radius:999px;background:var(--bg-soft);color:var(--navy);border:1px solid var(--line)}

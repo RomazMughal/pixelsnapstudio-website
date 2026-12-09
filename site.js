@@ -5,6 +5,7 @@ const CONTACT_EMAIL = "contact@pixelsnapstudio.com";
 const GAMES = [
   {
     name: "Cricket Smash Heroes",
+    icon: "img/icon-cricket.jpg",
     tag: "Sports",
     img: "img/cricket-smash-heroes.jpg",
     desc: "Step up to the crease and smash sixes! Time your shots, beat the bowlers and chase big targets in quick, action-packed matches.",
@@ -12,6 +13,7 @@ const GAMES = [
   },
   {
     name: "Puppy Ranch: Pet Breeder",
+    icon: "img/icon-puppy.jpg",
     tag: "Casual",
     img: "img/puppy-ranch.jpg",
     desc: "Raise, care for and breed adorable puppies. Grow your ranch, discover new breeds and build the happiest dog farm around.",
@@ -19,6 +21,7 @@ const GAMES = [
   },
   {
     name: "Desert Gunship",
+    icon: "img/icon-gunship.jpg",
     tag: "Action",
     img: "img/desert-gunship.jpg",
     desc: "Take the controls of an attack helicopter and strike enemy bases across the desert. Upgrade your gunship and survive every mission.",
@@ -26,13 +29,16 @@ const GAMES = [
   },
   {
     name: "Ace Squadron: Sky Shooter",
+    icon: "img/icon-ace.jpg",
     tag: "Shooter",
-    img: "",
+    img: "img/ace-squadron.jpg",
+    pos: "right center",
     desc: "Fly into battle as an ace pilot. Dodge bullets, blast enemy fighters and power up your jet in this fast arcade sky shooter.",
     links: { "GameDistribution": "", "Playgama": "" }
   },
   {
     name: "Bubble Smash",
+    icon: "img/icon-bubble.jpg",
     tag: "Puzzle",
     img: "img/bubble-smash.jpg",
     desc: "Merge, match and pop your way through colorful levels. Unlock power-ups and smash every bubble on the board.",
@@ -57,12 +63,12 @@ const skyCover = name => `
   </div>`;
 
 document.getElementById("game-grid").innerHTML = GAMES.map(g => {
-  const thumb = g.img ? `<img src="${g.img}" alt="${g.name}" loading="lazy">` : skyCover(g.name);
+  const thumb = g.img ? `<img src="${g.img}" alt="${g.name}" loading="lazy"${g.pos ? ` style="object-position:${g.pos}"` : ""}>` : skyCover(g.name);
   const plats = Object.entries(g.links).map(([p, url]) =>
     url ? `<a href="${url}" target="_blank" rel="noopener">▶ ${p}</a>` : `<span>${p}</span>`).join("");
   return `<article class="game reveal">
     <div class="thumb">${thumb}<span class="tag">${g.tag}</span></div>
-    <div class="body"><h3>${g.name}</h3><p>${g.desc}</p><div class="platforms">${plats}</div></div>
+    <div class="body"><div class="title-row"><img class="gicon" src="${g.icon}" alt="${g.name} icon" loading="lazy"><h3>${g.name}</h3></div><p>${g.desc}</p><div class="platforms">${plats}</div></div>
   </article>`;
 }).join("");
 
