@@ -1,2 +1,3 @@
 google.com, pub-2450117536276211, DIRECT, f08c47fec0942fa0
 inmobi.com, 6b0a4ed0d43046bab8983e46a7d584b0, DIRECT, 83e75a7ae333ca9d
+facebook.com, 1729590961916638, RESELLER, c3e20eee3f780d68
