@@ -1,0 +1,224 @@
+{
+ "v": 1,
+ "updated": "2026-12-11",
+ "note": "Cricket Smash Heroes: Today's Big Match. Teams must be spelled as in the game. a = home team. days = how many days the card shows (Tests 5).",
+ "matches": [
+  {
+   "date": "2026-12-12",
+   "a": "South Africa",
+   "b": "Bangladesh",
+   "format": "T20I",
+   "match": "2nd T20I"
+  },
+  {
+   "date": "2026-12-13",
+   "a": "India",
+   "b": "Sri Lanka",
+   "format": "ODI",
+   "match": "1st ODI"
+  },
+  {
+   "date": "2026-12-13",
+   "a": "South Africa",
+   "b": "Bangladesh",
+   "format": "T20I",
+   "match": "3rd T20I"
+  },
+  {
+   "date": "2026-12-16",
+   "a": "India",
+   "b": "Sri Lanka",
+   "format": "ODI",
+   "match": "2nd ODI"
+  },
+  {
+   "date": "2026-12-17",
+   "a": "South Africa",
+   "b": "England",
+   "format": "Test",
+   "match": "1st Test",
+   "days": 5
+  },
+  {
+   "date": "2026-12-17",
+   "a": "Australia",
+   "b": "New Zealand",
+   "format": "Test",
+   "match": "2nd Test",
+   "days": 5
+  },
+  {
+   "date": "2026-12-19",
+   "a": "India",
+   "b": "Sri Lanka",
+   "format": "ODI",
+   "match": "3rd ODI"
+  },
+  {
+   "date": "2026-12-22",
+   "a": "India",
+   "b": "Sri Lanka",
+   "format": "T20I",
+   "match": "1st T20I"
+  },
+  {
+   "date": "2026-12-24",
+   "a": "India",
+   "b": "Sri Lanka",
+   "format": "T20I",
+   "match": "2nd T20I"
+  },
+  {
+   "date": "2026-12-26",
+   "a": "South Africa",
+   "b": "England",
+   "format": "Test",
+   "match": "2nd Test",
+   "days": 5
+  },
+  {
+   "date": "2026-12-26",
+   "a": "Australia",
+   "b": "New Zealand",
+   "format": "Test",
+   "match": "3rd Test",
+   "days": 5
+  },
+  {
+   "date": "2026-12-27",
+   "a": "India",
+   "b": "Sri Lanka",
+   "format": "T20I",
+   "match": "3rd T20I"
+  },
+  {
+   "date": "2027-01-03",
+   "a": "India",
+   "b": "Zimbabwe",
+   "format": "ODI",
+   "match": "1st ODI"
+  },
+  {
+   "date": "2027-01-04",
+   "a": "Australia",
+   "b": "New Zealand",
+   "format": "Test",
+   "match": "4th Test",
+   "days": 5
+  },
+  {
+   "date": "2027-01-06",
+   "a": "India",
+   "b": "Zimbabwe",
+   "format": "ODI",
+   "match": "2nd ODI"
+  },
+  {
+   "date": "2027-01-09",
+   "a": "India",
+   "b": "Zimbabwe",
+   "format": "ODI",
+   "match": "3rd ODI"
+  },
+  {
+   "date": "2027-01-10",
+   "a": "South Africa",
+   "b": "England",
+   "format": "ODI",
+   "match": "1st ODI"
+  },
+  {
+   "date": "2027-01-13",
+   "a": "South Africa",
+   "b": "England",
+   "format": "ODI",
+   "match": "2nd ODI"
+  },
+  {
+   "date": "2027-01-15",
+   "a": "South Africa",
+   "b": "England",
+   "format": "ODI",
+   "match": "3rd ODI"
+  },
+  {
+   "date": "2027-01-16",
+   "a": "New Zealand",
+   "b": "Sri Lanka",
+   "format": "ODI",
+   "match": "1st ODI"
+  },
+  {
+   "date": "2027-01-19",
+   "a": "New Zealand",
+   "b": "Sri Lanka",
+   "format": "ODI",
+   "match": "2nd ODI"
+  },
+  {
+   "date": "2027-01-20",
+   "a": "Pakistan",
+   "b": "Ireland",
+   "format": "ODI",
+   "match": "1st ODI"
+  },
+  {
+   "date": "2027-01-21",
+   "a": "India",
+   "b": "Australia",
+   "format": "Test",
+   "match": "1st Test",
+   "days": 5
+  },
+  {
+   "date": "2027-01-22",
+   "a": "New Zealand",
+   "b": "Sri Lanka",
+   "format": "ODI",
+   "match": "3rd ODI"
+  },
+  {
+   "date": "2027-01-22",
+   "a": "Pakistan",
+   "b": "Ireland",
+   "format": "ODI",
+   "match": "2nd ODI"
+  },
+  {
+   "date": "2027-01-24",
+   "a": "Pakistan",
+   "b": "Ireland",
+   "format": "ODI",
+   "match": "3rd ODI"
+  },
+  {
+   "date": "2027-01-26",
+   "a": "New Zealand",
+   "b": "Sri Lanka",
+   "format": "T20I",
+   "match": "1st T20I"
+  },
+  {
+   "date": "2027-01-29",
+   "a": "India",
+   "b": "Australia",
+   "format": "Test",
+   "match": "2nd Test",
+   "days": 5
+  },
+  {
+   "date": "2027-01-29",
+   "a": "New Zealand",
+   "b": "Sri Lanka",
+   "format": "T20I",
+   "match": "2nd T20I"
+  },
+  {
+   "date": "2027-01-31",
+   "a": "New Zealand",
+   "b": "Sri Lanka",
+   "format": "T20I",
+   "match": "3rd T20I"
+  }
+ ]
+}
