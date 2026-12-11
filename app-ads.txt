@@ -5,7 +5,7 @@ google.com, pub-2450117536276211, DIRECT, f08c47fec0942fa0
 inmobi.com, 6b0a4ed0d43046bab8983e46a7d584b0, DIRECT, 83e75a7ae333ca9d
 
 # Meta Audience Network
-facebook.com, 1729590961916638, RESELLER, c3e20eee3f780d68
+facebook.com, 30032612869678345, DIRECT, c3e20eee3f780d68
 
 # Unity Ads (list from Unity dashboard)
 adwmg.com, 159512, RESELLER, c9688a22012618e7
